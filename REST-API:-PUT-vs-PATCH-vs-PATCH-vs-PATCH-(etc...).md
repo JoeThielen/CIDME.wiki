@@ -1,4 +1,4 @@
-**NOTE:  _The purpose of this article is simple to record some information related to the PUT vs PATCH (and PATCH vs PATCH) debate in the context of CIDME usage for partial updates of resources._**
+**NOTE:  _The purpose of this article is simply to record some information related to the PUT vs PATCH (and PATCH vs PATCH) debate in the context of CIDME usage for partial updates of resources._**
 
 
 ***
